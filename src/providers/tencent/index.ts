@@ -20,6 +20,9 @@ export { getFundQuotes } from './fundQuote';
 // 分时
 export { getTodayTimeline } from './timeline';
 
+// A 股历史 K 线
+export { getHistoryKline, type HistoryKlineOptions } from './aShareKline';
+
 // 批量
 export {
   getAShareCodeList,

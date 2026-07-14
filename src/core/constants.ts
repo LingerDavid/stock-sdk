@@ -5,6 +5,9 @@
 // 腾讯财经 API
 export const TENCENT_BASE_URL = 'https://qt.gtimg.cn';
 export const TENCENT_MINUTE_URL = 'https://web.ifzq.gtimg.cn/appstock/app/minute/query';
+/** A 股历史 K 线（日/周/月，前/后复权） */
+export const TENCENT_FQKLINE_URL =
+  'https://web.ifzq.gtimg.cn/appstock/app/fqkline/get';
 
 // 股票代码列表
 export const A_SHARE_LIST_URL = 'https://assets.linkdiary.cn/shares/zh_a_list.json';
